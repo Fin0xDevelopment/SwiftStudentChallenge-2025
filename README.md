@@ -79,11 +79,4 @@
 ## 👤 Author
 
 **Bartłomiej Kędzierski**  
-- Project for **Swift Student Challenge 2025**  
-- GitHub: [@Finox](https://github.com/) *(or your GitHub handle)*
-
----
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
+- Project for **Swift Student Challenge 2025**
